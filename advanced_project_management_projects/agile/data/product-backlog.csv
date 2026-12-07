@@ -1,0 +1,36 @@
+#,User Story,MoSCoW,Story Points
+1,Account creation via email + OTP,MUST,5
+2,Identity & property document upload,MUST,5
+3,Cookie & tracking consent enforcement,MUST,8
+4,Marketing & analytics data consent (GDPR),MUST,3
+5,Automated digital payments (SEPA / 3DS 2.0),MUST,8
+6,Personal information editing,MUST,3
+7,Multi-Factor Authentication (MFA) login,MUST,5
+8,Permanent account deletion (GDPR Right to be Forgotten),MUST,5
+9,In-app customer support hotline,MUST,3
+10,CEO dashboard — daily active users,MUST,5
+11,Billing history download (PDF),MUST,5
+12,Accessibility compliance — WCAG 2.1 AA,MUST,8
+13,Estimated monthly bill projection,SHOULD,8
+14,Month-over-month consumption comparison,SHOULD,8
+15,Monthly energy spending budget tracker,SHOULD,13
+16,SMS alert for consumption anomalies,SHOULD,5
+17,Real-time CRM dashboard mirroring,SHOULD,13
+18,CRM-triggered password / MFA reset,SHOULD,3
+19,Operator notes on customer profile (CRM),SHOULD,2
+20,Aggregated CO₂ reduction dashboard (CEO),SHOULD,5
+21,Biometric authentication,SHOULD,5
+22,Peak vs. off-peak energy cost breakdown,COULD,5
+23,Energy consumption → kg CO₂ translation,COULD,5
+24,Regional engagement metrics filter (CEO),COULD,3
+25,Critical-alerts-only notification mode,COULD,3
+26,Current vs. previous week consumption chart,COULD,3
+27,Always-on device consumption identification,COULD,5
+28,Budget threshold alert (% reached),COULD,3
+29,Energy-saving tips on budget threshold,COULD,3
+30,CO₂ footprint comparison with similar users,COULD,8
+31,Graceful offline mode,COULD,3
+32,CRM override for false-positive anomaly flags,COULD,3
+33,High-renewable grid availability notification,COULD,5
+34,Customer app usage time in CRM profile,COULD,2
+35,Custom push notification from CRM operator,COULD,3

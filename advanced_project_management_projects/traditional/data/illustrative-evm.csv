@@ -1,0 +1,6 @@
+Metric,Value,Interpretation
+SPI,0.82,Behind schedule
+CPI,0.95,Over budget relative to earned value
+EAC,605000,Approximate forecast EUR
+VAC,-33000,Approximate variance EUR
+TCPI,1.04,Required future cost efficiency
