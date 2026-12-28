@@ -53,4 +53,4 @@ The charter and RACI identify Kevin Christopher Arunkumar as the mechanical engi
 | Earned value | [Illustrative metrics (CSV)](data/illustrative-evm.csv) |
 | Cash flow | [Project balance](deliverables/project-balance.pdf) |
 
-The original MS Project schedule, charter, RACI, risk workbook, EVM workbook and full report are held in the private source collection pending privacy/version review. The reconstructed work-package XML reproduces the CPM model; it does not replace the original detailed native MPP. Resource and cost exhibits have not been recalculated.
+The [Microsoft Project file](schedule/steel-frame-factory-cpm-schedule.mpp) reconstructs the schedule at work-package level. The detailed original schedule, charter, RACI, risk workbook, earned-value workbook and full report remain private. Resource and cost exhibits retain the original planning assumptions.
